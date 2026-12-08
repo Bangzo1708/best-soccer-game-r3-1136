@@ -1,0 +1,29 @@
+/* Aurora Cup page shell: one full-bleed canvas, letterboxed on any screen. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #050b1d; height: 100%; }
+body {
+  display: grid;
+  place-items: center;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  overflow: hidden;
+}
+#stadium-shell { position: relative; width: min(100vw, calc(100vh * 16 / 9)); }
+#match-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #0a2e1a;
+  box-shadow: 0 0 90px rgba(34, 211, 238, 0.35);
+  cursor: crosshair;
+}
+#fallback-note {
+  position: absolute;
+  inset: auto 0 8px 0;
+  margin: 0;
+  text-align: center;
+  color: #bfe9ff;
+  font-size: 14px;
+  pointer-events: none;
+  opacity: 0;
+}
